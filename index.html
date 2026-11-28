@@ -947,12 +947,15 @@
     import { getAuth, GoogleAuthProvider, signInWithPopup, signOut, onAuthStateChanged } from "https://www.gstatic.com/firebasejs/10.12.2/firebase-auth.js";
     import { getFirestore, doc, getDoc, setDoc, onSnapshot } from "https://www.gstatic.com/firebasejs/10.12.2/firebase-firestore.js";
 
-    const FIREBASE_CONFIG = {
-      apiKey: "",
-      authDomain: "",
-      projectId: "",
-      appId: ""
-    };
+    const firebaseConfig = {
+  apiKey: "AIzaSyBT7CwlQTXF45HObOVNQ8Zm9wCrE2QlzEU",
+  authDomain: "knowledge-ark.firebaseapp.com",
+  projectId: "knowledge-ark",
+  storageBucket: "knowledge-ark.firebasestorage.app",
+  messagingSenderId: "822351203080",
+  appId: "1:822351203080:web:66d52069c41d73f7653abd",
+  measurementId: "G-NB2GP6T3WX"
+};
 
     const DEFAULT_ADMIN_EMAILS = [
       "captain@knowledge-ark.edu.tw"
